@@ -1,0 +1,24 @@
+[GENERATED OBJECT FILE]
+b__hello_world.o
+[PROJECT FILES]
+C:\Users\User\hello_world\hello_world.gpr
+20260219182230 ea2e3284d643792a6299989e8d645ba8
+C:\Users\User\hello_world\config\hello_world_config.gpr
+20260219182232 51695ed843bdbf677c3b6382ff700c12
+[BOUND OBJECT FILES]
+C:\Users\User\hello_world\obj\development\hello_world.o
+[GENERATED SOURCE FILES]
+b__hello_world.ads
+b__hello_world.adb
+b__hello_world.ali
+[RESULTING OPTIONS]
+-LC:\Users\User\hello_world\obj\development\
+-LC:\Users\User\hello_world\obj\development\
+-LC:/users/user/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/
+-static
+-static-libgcc
+C:/users/user/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/libgnarl.a
+C:/users/user/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/libgnat.a
+-Xlinker
+--stack=0x800000,0x1000
+-mthreads

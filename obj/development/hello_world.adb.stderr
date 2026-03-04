@@ -1,0 +1,7 @@
+hello_world.adb:7:07: (style) space required [-gnatyc]
+hello_world.adb:19:07: (style) space required [-gnatyc]
+hello_world.adb:48:16: (style) space required [-gnatyc]
+hello_world.adb:54:10: (style) space required [-gnatyc]
+hello_world.adb:55:23: (style) trailing spaces not permitted [-gnatyb]
+hello_world.adb:62:07: (style) space required [-gnatyc]
+hello_world.adb:109:10: (style) space required [-gnatyc]
